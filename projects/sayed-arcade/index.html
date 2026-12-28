@@ -9,12 +9,23 @@
   <link rel="icon" href="../../projects/sayed-arcade/mark.svg">
   <link rel="preload" as="image" href="../../projects/sayed-arcade/art/sayed.webp">
   <link rel="preload" as="font" href="../../projects/sayed-arcade/fonts/display.woff2" type="font/woff2" crossorigin>
-  <script type="module" crossorigin src="../../assets/arcade-BrPWNN5S.js"></script>
+  <script type="module" crossorigin src="../../assets/arcade-G5D16VJf.js"></script>
   <link rel="modulepreload" crossorigin href="../../assets/projects--FW5__8b.js">
-  <link rel="stylesheet" crossorigin href="../../assets/arcade-BmOtAGPR.css">
+  <link rel="stylesheet" crossorigin href="../../assets/arcade-vNsxzs9R.css">
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="flag-bh" viewBox="0 0 68 44">
+    <path fill="#df1630" d="M2 2h64v40H2z"/>
+    <path fill="#fff" d="M2 2h15v1h3v1h3v1h3v2h-3v1h-3v1h-3v1v1h3v1h3v1h3v2h-3v1h-3v1h-3v1v1h3v1h3v1h3v2h-3v1h-3v1h-3v1v1h3v1h3v1h3v2h-3v1h-3v1h-3v1v1h3v1h3v1h3v2h-3v1h-3v1h-3v1H2z"/>
+    <path fill="#ff5261" d="M17 2h49v1H17z"/>
+    <path fill="#990f29" d="M17 41h49v1H17z"/>
+  </symbol>
+  <symbol id="flag-jp" viewBox="0 0 34 22">
+    <path fill="#fff" d="M1 1h32v20H1z"/>
+    <path fill="#c91039" d="M14 5h6v1h2v2h1v6h-1v2h-2v1h-6v-1h-2v-2h-1V8h1V6h2z"/>
+    <path fill="#e0d9d2" d="M1 20h32v1H1z"/>
+  </symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v16m-7-7 7 7 7-7"/></symbol>
   <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
   <symbol id="chevron" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
@@ -31,7 +42,10 @@
   <section id="home" aria-label="Start">
     <div class="intro">
       <h1>Hi, I’m<br><span>Sayed<b>.</b><svg viewBox="0 0 305 30" aria-hidden="true"><path d="M4 24Q119 -2 277 9Q304 12 300 16Q190 8 5 29Z" fill="currentColor"/></svg></span></h1>
-      <p>I’ve built apps in<br> Bahrain and Japan<span>.</span></p>
+      <p>I’ve built apps in<br>
+        <span class="country"><svg class="flag" viewBox="0 0 68 44" aria-hidden="true"><use href="#flag-bh"/></svg>Bahrain</span> and
+        <span class="country"><svg class="flag" viewBox="0 0 34 22" aria-hidden="true"><use href="#flag-jp"/></svg>Japan<span>.</span></span>
+      </p>
     </div>
     <div class="hint">Try the buttons!
       <svg viewBox="0 0 168 99" aria-hidden="true"><path d="M154 6c-1 46-53 74-73 51-17-21 26-41 21-10C97 80 46 95 8 78m15-9L5 78l14 15"/></svg>
@@ -55,7 +69,7 @@
     <canvas id="space" aria-hidden="true"></canvas>
     <div class="profile">
       <div class="label"><img src="../../projects/sayed-arcade/mark.svg" alt="">PLAYER 01</div>
-      <h2>I’m Sayed Abdulla. I led the mobile team at E‑Growth in <em>Japan.</em> Now I build <em>Sahel,</em> a financial app used by <em>70,000+</em> customers in Bahrain.</h2>
+      <h2>I’m Sayed Abdulla. I led a mobile development team in <em class="japan"><svg class="flag" viewBox="0 0 34 22" aria-hidden="true"><use href="#flag-jp"/></svg>Japan.</em> Now I build <em class="sahel">Sahel,</em> a financial app used by <em>70,000+</em> customers in&nbsp;Bahrain.</h2>
       <div class="actions"><button class="pill" data-go="2">Explore my work <svg><use href="#down"/></svg></button><a class="line" href="../../resume.pdf" target="_blank" rel="noopener">View CV <svg><use href="#out"/></svg></a></div>
     </div>
   </section>
